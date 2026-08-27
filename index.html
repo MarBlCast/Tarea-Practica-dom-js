@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Modulo Dinamico Web</title>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+  <button id="btnNavegacion" class="toggle-nav-btn">☰</button>
+
+  <nav id="panelNavegacion" class="nav-drawer">
+    <div class="nav-header">Menú Principal</div>
+    <ul class="nav-links">
+      <li><button type="button" id="itemSeccionBienvenida" class="nav-item active">Inicio</button></li>
+      <li><button type="button" id="itemSeccionFormulario" class="nav-item">Formulario</button></li>
+    </ul>
+  </nav>
+
+  <main id="viewContainer" class="main-viewport">
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
